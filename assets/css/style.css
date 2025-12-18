@@ -1,0 +1,486 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Inter;
+}
+nav {
+  height: 90px;
+  padding: 0 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #eff8ff;
+  ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    cursor: pointer;
+  }
+  .login {
+    background-color: #025595;
+    color: white;
+    padding: 10px 49px;
+    border-radius: 6px;
+    border: none;
+    &:hover {
+      color: white;
+      box-shadow: -4px 4px 5px rgb(107, 107, 107);
+      font-size: 14px;
+    }
+  }
+  .icon {
+    display: none;
+    border: none;
+    background: none;
+  }
+}
+.hero {
+  height: 86vh;
+  padding: 122px 70px 0;
+  background-color: #eff8ff;
+  background-image: url(./../image/bg-header.png);
+  background-repeat: no-repeat;
+  background-position: bottom right;
+  h1 {
+    max-width: 549px;
+    font-size: 60px;
+    line-height: 80px;
+    color: #222222;
+  }
+  .p-hero {
+    max-width: 423px;
+    height: 52px;
+    padding: 20px 0 100px;
+    color: #22222280;
+  }
+  .info {
+    max-width: 866px;
+    min-height: 100px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background-color: #ffffffcc;
+    backdrop-filter: blur(16px);
+    border-radius: 16px;
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .circle {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background-color: #02559513;
+    }
+    .text {
+      padding: 0 20px;
+      h2 {
+        font-size: 18px;
+      }
+      .p-info {
+        margin: 10px 0;
+      }
+    }
+  }
+}
+.works {
+  padding: 70px 94px;
+  .text-works {
+    margin: 0 0 56px;
+    h1 {
+      padding-bottom: 10px;
+    }
+    p {
+      color: #22222280;
+    }
+  }
+  .card-container {
+    display: flex;
+    .card {
+      max-width: 380px;
+      padding: 30px 40px 80px;
+      border-radius: 15px;
+      .text-card {
+        margin: 20px 0;
+        h2 {
+          margin-bottom: 10px;
+          size: 22px;
+          color: #222222;
+        }
+        p {
+          font-size: 14px;
+          color: #22222280;
+        }
+      }
+      &:nth-child(2) {
+        background-color: #025595;
+        h2 {
+          color: #ffffff;
+        }
+        p {
+          color: #ffffff;
+        }
+      }
+    }
+  }
+}
+
+.dream {
+  background-image: url(./../image/Rectangle\ 4102.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  .text-dream {
+    background-color: #00000080;
+    padding: 100px;
+    text-align: center;
+    color: #ffffff;
+    h1 {
+      font-size: 70px;
+      margin-bottom: 55px;
+    }
+    p {
+      font-size: 30px;
+    }
+  }
+}
+.trending {
+  margin: 94px 70px;
+  .text-trending {
+    margin: 0 0 56px;
+    h1 {
+      margin-bottom: 10px;
+    }
+    p {
+      color: #22222280;
+      font-size: 15px;
+    }
+  }
+  .card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    .card {
+      background-color: #ffffff26;
+      max-width: 350px;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #0000001a;
+      .image {
+        width: 100%;
+        margin-bottom: 16px;
+      }
+      .price {
+        font-size: 18px;
+        font-weight: 600;
+        color: #025595;
+        margin-bottom: 10px;
+      }
+      .details {
+        font-size: 31px;
+        font-weight: 600;
+        color: #222222;
+        margin-bottom: 38px;
+      }
+      .location-card {
+        display: flex;
+        gap: 7px;
+        p {
+          color: #222222;
+          font-size: 14px;
+          margin-top: 4px;
+        }
+      }
+    }
+  }
+}
+.best-deals {
+  margin: 94px 70px;
+  h1 {
+    padding: 10px 0;
+  }
+  p {
+    margin-bottom: 56px;
+    color: #22222280;
+  }
+  ul {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    cursor: pointer;
+    li {
+      padding: 15px;
+    }
+    & li:nth-child(1) {
+      color: #025595;
+      border-bottom: 3px solid #025595;
+    }
+  }
+  .image-container {
+    display: flex;
+    gap: 30px;
+    margin: 41px 0;
+    .card-image {
+      position: relative;
+      width: 100%;
+      img {
+        width: 100%;
+      }
+    }
+    .button-Featured {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 6px 12px;
+      background-color: #2222222c;
+      color: #ffffff;
+      border: 2px solid #ffffff;
+      border-radius: 6px;
+    }
+    .button-3D {
+      position: absolute;
+      top: 14px;
+      left: 100px;
+      padding: 6px;
+      background-color: #2222222c;
+      color: #ffffff;
+      border: 2px solid #ffffff;
+      border-radius: 6px;
+    }
+  }
+}
+footer {
+  padding: 35px 70px;
+  .top-footer {
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+  }
+  .flora-icon {
+    max-width: 350px;
+    p {
+      margin: 30px 0;
+      font-size: 17px;
+      color: #22222280;
+    }
+  }
+  .service {
+    max-width: 200px;
+    p {
+      margin-top: 20px;
+    }
+  }
+  .about {
+    max-width: 200px;
+    p {
+      margin-top: 20px;
+    }
+  }
+  .location-footer {
+    p {
+      font-size: 12px;
+      margin-top: 20px;
+    }
+    .contain-link {
+      display: flex;
+      gap: 16px;
+      margin-top: 20px;
+      .circle {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: #025595;
+      }
+    }
+  }
+  .bottom-footer {
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+    .text-bottom {
+      display: flex;
+      gap: 30px;
+    }
+  }
+}
+
+@media screen and (max-width: 992px) {
+  nav {
+    padding: 0 40px;
+
+    ul,
+    .login {
+      display: none;
+    }
+
+    .icon {
+      display: block;
+    }
+  }
+  .hero {
+    padding: 0;
+    background-size: 500px;
+
+    h1 {
+      font-size: 30px;
+      line-height: 46px;
+      padding: 40px 20px 20px;
+    }
+    .p-hero {
+      padding: 0;
+      font-size: 12px;
+      margin: 20px 47px 35px 19px;
+    }
+    .info {
+      padding: 20px 39px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      gap: 24px;
+      border-radius: 0;
+      .card {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+      .text {
+        h2 {
+          font-size: 16px;
+        }
+      }
+      .p-info {
+        font-size: 10px;
+      }
+      .circle {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+      }
+    }
+  }
+  .works {
+    padding: 0;
+    margin: 64px 20px;
+    .card-container {
+      display: flex;
+      flex-direction: column;
+      .card {
+        padding: 15px 18px 28px;
+        margin-bottom: 20px;
+      }
+      .text-card {
+        margin: 64px 20px 42px;
+        h2 {
+          font-size: 20px;
+        }
+      }
+    }
+  }
+  .dream {
+    .text-dream {
+      padding: 50px;
+      h1 {
+        font-size: 30px;
+        margin-bottom: 15px;
+      }
+      p {
+        font-size: 13px;
+      }
+    }
+  }
+  .trending {
+    margin: 64px 0;
+    padding: 10px 20px;
+    .card-container {
+      flex-direction: column;
+      .card {
+        .details {
+          font-size: 16px;
+        }
+        .location-card {
+          img {
+            width: 18px;
+            height: 18px;
+            margin: 5px 0;
+          }
+          p {
+            font-size: 10px;
+            margin-top: 5px;
+          }
+        }
+      }
+    }
+  }
+  .best-deals {
+    margin: 60px 20px;
+    ul {
+      padding: 0; 
+        gap: 0px;
+
+      li {
+        font-size: 12px;
+        padding: 5px;
+      }
+    }
+    .li-hiden {
+      display: none;
+    }
+    .image-container {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+  footer {
+    padding: 0;
+    width: 100%;
+    .top-footer {
+      margin-bottom: 0;
+      padding: 35px;
+      flex-direction: column;
+      gap: 35px;
+      .service {
+        width: 100%;
+      }
+      .about {
+        width: 100%;
+      }
+      .flora-icon {
+        p {
+          width: 100%;
+          font-size: 12px;
+        }
+      }
+      .location-footer {
+        p {
+          margin-top: 20px;
+          font-size: 12px;
+          width: 100%;
+        }
+      }
+    }
+    .bottom-footer {
+      flex-direction: column;
+      gap: 10px;
+      margin: 0;
+      padding: 10px 5px;
+      .Copyright {
+        font-size: 14px;
+      }
+      .text-bottom {
+        padding: 7px 15px;
+        font-size: 14px;
+      }
+    }
+  }
+}
